@@ -1,1 +1,1 @@
-console.log("JavaScrijbkpt")
+console.log("Hello, World!");
